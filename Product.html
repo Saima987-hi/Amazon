@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon.com: Apple MacBook Pro 14-inch</title>
+  <link rel="stylesheet" href="Product.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-left">
+    <div class="logo" onclick="window.location.href='index.html'">
+      <span class="logo-text">amazon</span>
+      <span class="logo-smile">↗</span>
+    </div>
+    <div class="delivery">📍 Deliver to Pakistan</div>
+  </div>
+  <div class="nav-center">
+    <div class="search-bar">
+      <select class="search-category"><option>All</option><option>Electronics</option><option>Computers</option></select>
+      <input type="text" placeholder="Search Amazon" />
+      <button class="search-btn">🔍</button>
+    </div>
+  </div>
+  <div class="nav-right">
+    <div class="nav-item">
+      <span class="nav-small">Hello, sign in</span>
+      <span class="nav-bold">Account &amp; Lists ▾</span>
+    </div>
+    <div class="nav-item">
+      <span class="nav-small">Returns</span>
+      <span class="nav-bold">&amp; Orders</span>
+    </div>
+    <div class="nav-item cart" onclick="window.location.href='cart.html'" style="cursor:pointer;">
+      <span class="cart-icon">🛒</span>
+      <span class="cart-count" id="cartCount">0</span>
+      <span class="nav-bold">Cart</span>
+    </div>
+  </div>
+</header>
+
+<!-- SUB NAV -->
+<nav class="sub-nav">
+  <span>☰ All</span>
+  <span>Best Sellers</span>
+  <span>Today's Deals</span>
+  <span>New Releases</span>
+  <span>Prime</span>
+  <span>Customer Service</span>
+  <span>Electronics</span>
+  <span>Fashion</span>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb-bar">
+  <a href="index.html">Home</a> ›
+  <a href="#">Electronics</a> ›
+  <a href="#">Computers</a> ›
+  <a href="#">Laptops</a> ›
+  <a href="#">Apple</a> ›
+  <span>MacBook Pro 14-inch M3 Pro</span>
+</div>
+
+<!-- PRODUCT MAIN -->
+<main class="product-main">
+  <div class="product-layout">
+
+    <!-- COL 1: Thumbnails -->
+    <div class="thumb-strip">
+      <div class="thumb active" onclick="switchImage(this,'https://macos-tahoe.com/images/blog/macbook-neo-complete-guide-specs-price-2026/hero.webp')">
+        <img src="https://macos-tahoe.com/images/blog/macbook-neo-complete-guide-specs-price-2026/hero.webp" alt="View 1"/>
+      </div>
+      <div class="thumb" onclick="switchImage(this,'https://m.media-amazon.com/images/I/61bX3A0WKFL._AC_SL1500_.jpg')">
+        <img src="https://m.media-amazon.com/images/I/61JqllsE+DL._AC_SX425_.jpg" alt="View 2"/>
+      </div>
+      <div class="thumb" onclick="switchImage(this,'https://m.media-amazon.com/images/I/71vFKBpKakL._AC_SL1500_.jpg')">
+        <img src="https://m.media-amazon.com/images/I/71vFKBpKakL._AC_SL1500_.jpg" alt="View 3"/>
+      </div>
+      <div class="thumb" onclick="switchImage(this,'https://m.media-amazon.com/images/I/81CQag6vagL._AC_SL1500_.jpg')">
+        <img src="https://m.media-amazon.com/images/I/514lf001KoL._AC_SX425_.jpg" alt="View 4"/>
+      </div>
+    </div>
+
+    <!-- COL 2: Main Image -->
+    <div class="main-img-col">
+      <div class="main-img-container">
+        <img id="mainImg" src="https://m.media-amazon.com/images/I/514lf001KoL._AC_SX425_.jpg" class="main-img" alt="MacBook Pro 14-inch"/>
+      </div>
+    </div>
+
+    <!-- COL 3: Product Info -->
+    <div class="product-info-col">
+      <div class="sponsored-tag">Sponsored ℹ</div>
+      <h1 class="prod-title">Apple MacBook Pro 14-inch Laptop — M3 Pro chip with 11‑core CPU and 14‑core GPU, 18GB Memory, 512GB SSD Storage, Space Black</h1>
+      <div class="brand-line">Brand: <a href="#" class="blue-link">Apple</a></div>
+
+      <div class="rating-row">
+        <span class="stars">★★★★½</span>
+        <a href="#" class="orange-link">4.7</a>
+        <a href="#" class="blue-link">2,843 ratings</a>
+        <span class="sep">|</span>
+        <a href="#" class="blue-link">350+ answered questions</a>
+      </div>
+
+      <div class="badges-row">
+        <div class="amz-choice-pill">
+          <span class="ac-tag">Amazon's<br/><b>Choice</b></span>
+          <span class="ac-kw">in Laptop Computers</span>
+        </div>
+        <div class="bsr-badge">#3 Best Seller in <a href="#" class="blue-link">Laptop Computers</a></div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="price-was">List Price: <s>$1,999.00</s></div>
+      <div class="price-row">
+        <span class="price-save">-15%</span>
+        <span class="price-now"><sup>$</sup>1,699<sup class="cents">00</sup></span>
+      </div>
+      <div class="price-sub">Inclusive of all taxes</div>
+      <div class="free-returns">↩ FREE Returns</div>
+
+      <div class="divider"></div>
+
+      <div class="option-section">
+        <div class="option-label">Style: <strong>Space Black</strong></div>
+        <div class="variant-row">
+          <div class="variant-box selected">
+            <div class="variant-color" style="background:#1c1c1e;"></div>
+            <div class="variant-name">Space Black</div>
+            <div class="variant-price">$1,699</div>
+          </div>
+          <div class="variant-box" onclick="selectVariant(this)">
+            <div class="variant-color" style="background:#e5e0da;border:1px solid #ccc;"></div>
+            <div class="variant-name">Silver</div>
+            <div class="variant-price">$1,699</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="option-section">
+        <div class="option-label">Storage: <strong>512GB SSD</strong></div>
+        <div class="variant-row">
+          <div class="storage-box selected">512 GB<br/><span>$1,699</span></div>
+          <div class="storage-box" onclick="selectStorage(this)">1 TB<br/><span>$1,899</span></div>
+          <div class="storage-box" onclick="selectStorage(this)">2 TB<br/><span>$2,299</span></div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="about-label">About this item</div>
+      <ul class="about-list">
+        <li>Apple M3 Pro chip with 11-core CPU and 14-core GPU for demanding pro workflows</li>
+        <li>18GB unified memory — run multiple pro apps blazingly fast</li>
+        <li>512GB SSD with sequential read speeds up to 7.4GB/s</li>
+        <li>14.2-inch Liquid Retina XDR display — 1000 nits sustained, 1600 nits peak</li>
+        <li>Up to 22-hour battery life; charge via MagSafe or either Thunderbolt port</li>
+        <li>Three Thunderbolt 4 ports, HDMI, SDXC card slot, headphone jack, MagSafe 3</li>
+        <li>macOS Sonoma — powerful, easy to use, designed for Apple silicon</li>
+      </ul>
+    </div>
+
+    <!-- COL 4: Buy Box -->
+    <div class="buy-box-col">
+      <div class="buy-box">
+        <div class="bb-price"><sup>$</sup>1,699<sup class="bb-cents">00</sup></div>
+        <div class="bb-sub">&amp; FREE Returns</div>
+
+        <div class="bb-delivery">
+          <div>⚡ <strong style="color:#007600;">FREE delivery</strong></div>
+          <div><strong>Monday, May 5</strong></div>
+          <div class="bb-del-prime">✅ Fastest: <strong>Today</strong> — Order within <strong style="color:#007600;">5 hrs</strong></div>
+        </div>
+
+        <div class="bb-location"><a href="#" class="blue-link">📍 Deliver to Pakistan</a></div>
+        <div class="bb-stock">In Stock</div>
+
+        <div class="bb-qty-row">
+          <label class="bb-qty-label">Qty:</label>
+          <select class="bb-qty" id="qtySelect">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          </select>
+        </div>
+
+        <button class="bb-btn-cart" onclick="addToCart()">Add to Cart</button>
+        <button class="bb-btn-buy" onclick="buyNow()">Buy Now</button>
+
+        <div class="bb-secure">🔒 Secure transaction</div>
+
+        <table class="bb-info-table">
+          <tr><td class="bb-info-label">Ships from</td><td><a href="#" class="blue-link">Amazon</a></td></tr>
+          <tr><td class="bb-info-label">Sold by</td><td><a href="#" class="blue-link">Amazon</a></td></tr>
+          <tr><td class="bb-info-label">Returns</td><td><a href="#" class="blue-link">Eligible</a></td></tr>
+        </table>
+
+        <div class="divider"></div>
+        <a href="#" class="bb-extra-link">♡ Add to Wish List</a>
+        <a href="#" class="bb-extra-link">🎁 Add a gift receipt</a>
+      </div>
+    </div>
+
+  </div><!-- /product-layout -->
+</main>
+
+<!-- PRODUCT SPECS + REVIEWS -->
+<section class="below-fold">
+  <div class="below-inner">
+
+    <div class="below-left">
+      <h2 class="section-heading">Product information</h2>
+      <div class="specs-grid">
+        <table class="specs-table">
+          <tr><th>Brand</th><td>Apple</td></tr>
+          <tr><th>Series</th><td>MacBook Pro</td></tr>
+          <tr><th>Screen Size</th><td>14.2 Inches</td></tr>
+          <tr><th>Color</th><td>Space Black</td></tr>
+          <tr><th>Hard Disk Size</th><td>512 GB</td></tr>
+        </table>
+        <table class="specs-table">
+          <tr><th>CPU Model</th><td>Apple M3 Pro</td></tr>
+          <tr><th>RAM</th><td>18 GB</td></tr>
+          <tr><th>OS</th><td>macOS Sonoma</td></tr>
+          <tr><th>Weight</th><td>3.5 lbs</td></tr>
+          <tr><th>Battery Life</th><td>22 Hours</td></tr>
+        </table>
+      </div>
+
+      <div class="divider" style="margin:24px 0;"></div>
+
+      <h2 class="section-heading">Customer reviews</h2>
+      <div class="rating-summary">
+        <div class="overall-block">
+          <div class="overall-score">4.7</div>
+          <div class="stars big-stars">★★★★½</div>
+          <div class="overall-sub">out of 5</div>
+          <div class="overall-sub">2,843 global ratings</div>
+        </div>
+        <div class="rating-bars">
+          <div class="rb-row"><a href="#" class="blue-link rb-label">5 star</a><div class="rb-track"><div class="rb-fill" style="width:78%"></div></div><span class="rb-pct">78%</span></div>
+          <div class="rb-row"><a href="#" class="blue-link rb-label">4 star</a><div class="rb-track"><div class="rb-fill" style="width:13%"></div></div><span class="rb-pct">13%</span></div>
+          <div class="rb-row"><a href="#" class="blue-link rb-label">3 star</a><div class="rb-track"><div class="rb-fill" style="width:5%"></div></div><span class="rb-pct">5%</span></div>
+          <div class="rb-row"><a href="#" class="blue-link rb-label">2 star</a><div class="rb-track"><div class="rb-fill" style="width:2%"></div></div><span class="rb-pct">2%</span></div>
+          <div class="rb-row"><a href="#" class="blue-link rb-label">1 star</a><div class="rb-track"><div class="rb-fill" style="width:2%"></div></div><span class="rb-pct">2%</span></div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="rev-header"><div class="rev-avatar">JD</div><strong>John D.</strong> ✅</div>
+        <div class="stars">★★★★★</div>
+        <div class="rev-headline">Absolutely incredible machine</div>
+        <div class="rev-meta">Reviewed in USA on April 15, 2024 | <span class="verified">Verified Purchase</span></div>
+        <p class="rev-body">The M3 Pro chip is insanely fast. Coming from an Intel MacBook, the difference is night and day. Battery life is phenomenal and the display is gorgeous. Zero thermal throttling, completely silent.</p>
+        <div class="rev-helpful"><span>327 people found this helpful</span> <a href="#" class="helpful-btn">Helpful</a></div>
+      </div>
+
+      <div class="review-card">
+        <div class="rev-header"><div class="rev-avatar">SM</div><strong>Sara M.</strong></div>
+        <div class="stars">★★★★☆</div>
+        <div class="rev-headline">Great laptop, pricey but worth it</div>
+        <div class="rev-meta">Reviewed in USA on March 22, 2024 | <span class="verified">Verified Purchase</span></div>
+        <p class="rev-body">Very impressed with build quality and performance. The Space Black color looks premium. The display is just stunning.</p>
+        <div class="rev-helpful"><span>214 people found this helpful</span> <a href="#" class="helpful-btn">Helpful</a></div>
+      </div>
+
+      <a href="#" class="see-all-reviews">See all reviews →</a>
+    </div>
+
+    <div class="below-right">
+      <div class="sidebar-widget">
+        <div class="widget-title">Similar items you might like</div>
+        <div class="sidebar-product">
+          <img src="https://m.media-amazon.com/images/I/71E02TiM94L._AC_UY218_.jpg" alt="MacBook Air"/>
+          <div class="sp-info">
+            <div class="sp-name">Apple MacBook Air 13-inch M2</div>
+            <div class="stars small-stars">★★★★½</div>
+            <div class="sp-price">$1,099.00</div>
+            <button class="sp-cart-btn" onclick="addOtherToCart('MacBook Air 13-inch M2','$1,099.00','https://m.media-amazon.com/images/I/71E02TiM94L._AC_UY218_.jpg')">Add to Cart</button>
+          </div>
+        </div>
+        <div class="sidebar-product">
+          <img src="https://m.media-amazon.com/images/I/71cmAChhQKL._AC_UY218_.jpg" alt="AirPods"/>
+          <div class="sp-info">
+            <div class="sp-name">Apple AirPods Pro 2nd Gen</div>
+            <div class="stars small-stars">★★★★½</div>
+            <div class="sp-price">$189.99</div>
+            <button class="sp-cart-btn" onclick="addOtherToCart('AirPods Pro 2nd Gen','$189.99','https://m.media-amazon.com/images/I/71cmAChhQKL._AC_UY218_.jpg')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FREQUENTLY BOUGHT TOGETHER -->
+<section class="fbt-section">
+  <h2 class="section-heading">Frequently bought together</h2>
+  <div class="fbt-row">
+    <div class="fbt-item">
+      <img src="https://macos-tahoe.com/images/blog/macbook-neo-complete-guide-specs-price-2026/hero.webp" alt="MacBook Pro"/>
+      <p>MacBook Pro 14"</p>
+      <span>$1,699.00</span>
+    </div>
+    <span class="fbt-plus">+</span>
+    <div class="fbt-item">
+      <img src="https://m.media-amazon.com/images/I/71cmAChhQKL._AC_UY218_.jpg" alt="AirPods Pro"/>
+      <p>AirPods Pro 2nd Gen</p>
+      <span>$189.99</span>
+    </div>
+    <span class="fbt-plus">+</span>
+    <div class="fbt-item">
+      <img src="https://m.media-amazon.com/images/I/51-U5dEbEBL._AC_UL320_.jpg" alt="Magic Mouse"/>
+      <p>Apple Magic Mouse</p>
+      <span>$79.00</span>
+    </div>
+    <div class="fbt-total">
+      <p>Total: <strong>$1,967.99</strong></p>
+      <button class="bb-btn-cart" onclick="addBundleToCart()">Add all three to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✓ Added to cart!</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <a href="#" class="back-to-top">Back to top</a>
+  <div class="footer-grid">
+    <div class="footer-col"><h4>Get to Know Us</h4><ul><li><a href="#">Careers</a></li><li><a href="#">About Amazon</a></li><li><a href="#">Amazon Devices</a></li></ul></div>
+    <div class="footer-col"><h4>Make Money with Us</h4><ul><li><a href="#">Sell on Amazon</a></li><li><a href="#">Become an Affiliate</a></li></ul></div>
+    <div class="footer-col"><h4>Payment Products</h4><ul><li><a href="#">Amazon Business Card</a></li><li><a href="#">Shop with Points</a></li></ul></div>
+    <div class="footer-col"><h4>Let Us Help You</h4><ul><li><a href="#">Your Account</a></li><li><a href="#">Your Orders</a></li><li><a href="#">Help</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-logo">amazon</span>
+    <p class="footer-copy">&copy; 1996–2026, Amazon.com, Inc. or its affiliates</p>
+  </div>
+</footer>
+
+<script>
+  const PRODUCT = {
+    name: 'Apple MacBook Pro 14-inch M3 Pro',
+    price: '$1,699.00',
+    img: 'https://macos-tahoe.com/images/blog/macbook-neo-complete-guide-specs-price-2026/hero.webp'
+  };
+
+  function getCart() { return JSON.parse(localStorage.getItem('amazonCart') || '[]'); }
+  function saveCart(c) { localStorage.setItem('amazonCart', JSON.stringify(c)); }
+
+  function updateCartCount() {
+    const cart = getCart();
+    const total = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cartCount').textContent = total;
+  }
+
+  function addToCart() {
+    const qty = parseInt(document.getElementById('qtySelect').value);
+    const cart = getCart();
+    const existing = cart.find(i => i.name === PRODUCT.name);
+    if (existing) { existing.qty += qty; }
+    else { cart.push({ name: PRODUCT.name, price: PRODUCT.price, img: PRODUCT.img, qty }); }
+    saveCart(cart);
+    updateCartCount();
+    showToast();
+  }
+
+  function buyNow() {
+    addToCart();
+    window.location.href = 'cart.html';
+  }
+
+  function addOtherToCart(name, price, img) {
+    const cart = getCart();
+    const existing = cart.find(i => i.name === name);
+    if (existing) { existing.qty += 1; }
+    else { cart.push({ name, price, img, qty: 1 }); }
+    saveCart(cart);
+    updateCartCount();
+    showToast();
+  }
+
+  function addBundleToCart() {
+    const items = [
+      { name: 'Apple MacBook Pro 14-inch M3 Pro', price: '$1,699.00', img: PRODUCT.img },
+      { name: 'AirPods Pro 2nd Gen', price: '$189.99', img: 'https://m.media-amazon.com/images/I/71cmAChhQKL._AC_UY218_.jpg' },
+      { name: 'Apple Magic Mouse', price: '$79.00', img: 'https://m.media-amazon.com/images/I/51-U5dEbEBL._AC_UL320_.jpg' }
+    ];
+    const cart = getCart();
+    items.forEach(item => {
+      const existing = cart.find(i => i.name === item.name);
+      if (existing) { existing.qty += 1; }
+      else { cart.push({ ...item, qty: 1 }); }
+    });
+    saveCart(cart);
+    updateCartCount();
+    showToast();
+  }
+
+  function switchImage(el, src) {
+    document.getElementById('mainImg').src = src;
+    document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  function selectVariant(el) {
+    document.querySelectorAll('.variant-box').forEach(b => b.classList.remove('selected'));
+    el.classList.add('selected');
+  }
+
+  function selectStorage(el) {
+    document.querySelectorAll('.storage-box').forEach(b => b.classList.remove('selected'));
+    el.classList.add('selected');
+  }
+
+  function showToast() {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2000);
+  }
+
+  updateCartCount();
+</script>
+
+</body>
+</html>

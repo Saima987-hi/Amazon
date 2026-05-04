@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon.com Shopping Cart</title>
+  <link rel="stylesheet" href="cart.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-left">
+    <div class="logo" onclick="window.location.href='index.html'">
+      <span class="logo-text">amazon</span>
+      <span class="logo-smile">↗</span>
+    </div>
+  </div>
+  <div class="nav-center">
+    <div class="search-bar">
+      <select class="search-category"><option>All</option></select>
+      <input type="text" placeholder="Search Amazon"/>
+      <button class="search-btn">🔍</button>
+    </div>
+  </div>
+  <div class="nav-right">
+    <div class="nav-item">
+      <span class="nav-small">Hello, sign in</span>
+      <span class="nav-bold">Account &amp; Lists ▾</span>
+    </div>
+    <div class="nav-item cart active-cart">
+      <span class="cart-icon">🛒</span>
+      <span class="cart-count" id="cartCount">0</span>
+      <span class="nav-bold">Cart</span>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE BODY -->
+<main class="cart-main">
+  <div class="cart-layout">
+
+    <!-- LEFT: Cart Items -->
+    <div class="cart-left">
+      <h1 class="cart-title">Shopping Cart</h1>
+      <div class="cart-header-row">
+        <span></span>
+        <span class="cart-header-price">Price</span>
+      </div>
+
+      <!-- Cart items rendered here -->
+      <div id="cartItems">
+        <!-- JS inserts items here -->
+      </div>
+
+      <!-- Empty state -->
+      <div id="emptyCart" class="empty-cart" style="display:none;">
+        <div class="empty-icon">🛒</div>
+        <h2>Your Amazon Cart is empty</h2>
+        <p>Shop today's deals and add items to your cart.</p>
+        <button class="continue-btn" onclick="window.location.href='index.html'">Continue Shopping</button>
+      </div>
+
+      <!-- Subtotal at bottom of list -->
+      <div class="cart-subtotal-bar" id="cartSubtotalBar">
+        <span>Subtotal (<span id="itemCountLabel">0</span> items): <strong id="subtotalAmount">$0.00</strong></span>
+      </div>
+    </div>
+
+    <!-- RIGHT: Order Summary -->
+    <div class="cart-right">
+      <div class="order-summary">
+        <div class="promo-row">
+          <input type="checkbox" id="gift" class="promo-check"/>
+          <label for="gift">This order contains a gift</label>
+        </div>
+
+        <div class="summary-subtotal">
+          Subtotal (<span id="summaryCount">0</span> items):
+          <strong id="summaryTotal">$0.00</strong>
+        </div>
+
+        <div class="summary-rows">
+          <div class="summary-row"><span>Shipping &amp; handling:</span><span class="green-text">FREE</span></div>
+          <div class="summary-row"><span>Estimated tax:</span><span id="taxAmount">$0.00</span></div>
+          <div class="divider"></div>
+          <div class="summary-row order-total"><span>Order total:</span><span id="orderTotal">$0.00</span></div>
+        </div>
+
+        <button class="checkout-btn" onclick="proceedCheckout()">Proceed to checkout</button>
+
+        <div class="secure-badge">🔒 Secure checkout</div>
+
+        <div class="payment-icons">
+          <span class="pay-icon">💳</span>
+          <span class="pay-icon">🏦</span>
+          <span class="pay-icon">📱</span>
+        </div>
+      </div>
+
+      <!-- EMI info -->
+      <div class="emi-box">
+        <p>💡 <strong>No Cost EMI</strong> available on select cards.</p>
+        <a href="#" class="blue-link">Learn more</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RECENTLY VIEWED -->
+  <div class="recently-viewed">
+    <h2 class="rv-title">Your recently viewed items</h2>
+    <div class="rv-row">
+      <div class="rv-item" onclick="window.location.href='product.html'">
+        <img src="https://macos-tahoe.com/images/blog/macbook-neo-complete-guide-specs-price-2026/hero.webp" alt="MacBook Pro"/>
+        <p>MacBook Pro 14-inch M3</p>
+        <span>$1,699.00</span>
+      </div>
+      <div class="rv-item">
+        <img src="https://m.media-amazon.com/images/I/71cmAChhQKL._AC_UY218_.jpg" alt="AirPods"/>
+        <p>AirPods Pro 2nd Gen</p>
+        <span>$189.99</span>
+      </div>
+      <div class="rv-item">
+        <img src="https://m.media-amazon.com/images/I/51-U5dEbEBL._AC_UL320_.jpg" alt="Stanley Cup"/>
+        <p>Stanley Cup</p>
+        <span>$35.00</span>
+      </div>
+      <div class="rv-item">
+        <img src="https://m.media-amazon.com/images/I/71QwoGmcfUL._AC_UY218_.jpg" alt="Air Fryer"/>
+        <p>Air Fryer</p>
+        <span>$79.99</span>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <a href="#" class="back-to-top">Back to top</a>
+  <div class="footer-grid">
+    <div class="footer-col"><h4>Get to Know Us</h4><ul><li><a href="#">Careers</a></li><li><a href="#">About Amazon</a></li></ul></div>
+    <div class="footer-col"><h4>Make Money with Us</h4><ul><li><a href="#">Sell on Amazon</a></li></ul></div>
+    <div class="footer-col"><h4>Payment Products</h4><ul><li><a href="#">Amazon Business Card</a></li></ul></div>
+    <div class="footer-col"><h4>Let Us Help You</h4><ul><li><a href="#">Your Account</a></li><li><a href="#">Help</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-logo">amazon</span>
+    <p class="footer-copy">&copy; 1996–2026, Amazon.com, Inc. or its affiliates</p>
+  </div>
+</footer>
+
+<script>
+  // ── Cart helpers ──
+  function getCart() { return JSON.parse(localStorage.getItem('amazonCart') || '[]'); }
+  function saveCart(c) { localStorage.setItem('amazonCart', JSON.stringify(c)); }
+
+  function parsePrice(p) { return parseFloat(String(p).replace(/[^0-9.]/g, '')) || 0; }
+
+  function updateCartCount() {
+    const cart = getCart();
+    const total = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cartCount').textContent = total;
+  }
+
+  function calcTotals() {
+    const cart = getCart();
+    const itemCount = cart.reduce((s, i) => s + i.qty, 0);
+    const subtotal = cart.reduce((s, i) => s + parsePrice(i.price) * i.qty, 0);
+    const tax = subtotal * 0.08;
+    const orderTotal = subtotal + tax;
+
+    document.getElementById('itemCountLabel').textContent = itemCount;
+    document.getElementById('subtotalAmount').textContent = '$' + subtotal.toFixed(2);
+    document.getElementById('summaryCount').textContent = itemCount;
+    document.getElementById('summaryTotal').textContent = '$' + subtotal.toFixed(2);
+    document.getElementById('taxAmount').textContent = '$' + tax.toFixed(2);
+    document.getElementById('orderTotal').textContent = '$' + orderTotal.toFixed(2);
+  }
+
+  function removeItem(name) {
+    let cart = getCart();
+    cart = cart.filter(i => i.name !== name);
+    saveCart(cart);
+    renderCart();
+  }
+
+  function changeQty(name, delta) {
+    let cart = getCart();
+    const item = cart.find(i => i.name === name);
+    if (item) {
+      item.qty += delta;
+      if (item.qty <= 0) { cart = cart.filter(i => i.name !== name); }
+    }
+    saveCart(cart);
+    renderCart();
+  }
+
+  function setQty(name, val) {
+    let cart = getCart();
+    const item = cart.find(i => i.name === name);
+    if (item) {
+      item.qty = parseInt(val);
+      if (item.qty <= 0) { cart = cart.filter(i => i.name !== name); }
+    }
+    saveCart(cart);
+    renderCart();
+  }
+
+  function renderCart() {
+    const cart = getCart();
+    const container = document.getElementById('cartItems');
+    const emptyEl = document.getElementById('emptyCart');
+    const subtotalBar = document.getElementById('cartSubtotalBar');
+
+    container.innerHTML = '';
+
+    if (cart.length === 0) {
+      emptyEl.style.display = 'flex';
+      subtotalBar.style.display = 'none';
+    } else {
+      emptyEl.style.display = 'none';
+      subtotalBar.style.display = 'flex';
+
+      cart.forEach(item => {
+        const total = (parsePrice(item.price) * item.qty).toFixed(2);
+        const div = document.createElement('div');
+        div.className = 'cart-item';
+        div.innerHTML = `
+          <div class="ci-img-wrap">
+            <img src="${item.img}" alt="${item.name}" class="ci-img" onerror="this.src='https://via.placeholder.com/120x120?text=Product'"/>
+          </div>
+          <div class="ci-details">
+            <p class="ci-name">${item.name}</p>
+            <p class="ci-in-stock">In Stock</p>
+            <p class="ci-free">FREE Delivery</p>
+            <div class="ci-controls">
+              <button class="qty-btn" onclick="changeQty('${item.name.replace(/'/g,"\\'")}', -1)">−</button>
+              <input type="number" class="qty-input" value="${item.qty}" min="1"
+                onchange="setQty('${item.name.replace(/'/g,"\\'")}', this.value)" />
+              <button class="qty-btn" onclick="changeQty('${item.name.replace(/'/g,"\\'")}', 1)">+</button>
+              <span class="ci-sep">|</span>
+              <button class="ci-action-btn" onclick="removeItem('${item.name.replace(/'/g,"\\'")}')">Delete</button>
+              <span class="ci-sep">|</span>
+              <button class="ci-action-btn">Save for later</button>
+            </div>
+          </div>
+          <div class="ci-price">
+            <span class="ci-total">$${total}</span>
+            <span class="ci-unit">${item.price} each</span>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    updateCartCount();
+    calcTotals();
+  }
+
+  function proceedCheckout() {
+    const cart = getCart();
+    if (cart.length === 0) {
+      alert('Your cart is empty. Add items to continue.');
+    } else {
+      alert('Proceeding to checkout... (Connect your backend here)');
+    }
+  }
+
+  // Init
+  renderCart();
+</script>
+
+</body>
+</html>

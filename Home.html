@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon - Explore Mother's Day Deals</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">
+        <span class="logo-text">amazon</span>
+        <span class="logo-smile">↗</span>
+      </div>
+      <div class="delivery">
+        <span class="location-icon">📍</span>
+        <span class="deliver-to">Deliver to Pakistan</span>
+      </div>
+    </div>
+    <div class="nav-center">
+      <div class="search-bar">
+        <select class="search-category">
+          <option>All</option>
+          <option>Electronics</option>
+          <option>Clothing</option>
+          <option>Kitchen</option>
+          <option>Books</option>
+          <option>Sports</option>
+        </select>
+        <input type="text" placeholder="Search Amazon" />
+        <button class="search-btn">🔍</button>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="nav-item">
+        <span class="nav-small">Hello, sign in</span>
+        <span class="nav-bold">Account &amp; Lists ▾</span>
+      </div>
+      <div class="nav-item">
+        <span class="nav-small">Returns</span>
+        <span class="nav-bold">&amp; Orders</span>
+      </div>
+      <div class="nav-item cart" onclick="window.location.href='cart.html'" style="cursor:pointer;">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" id="cartCount">0</span>
+        <span class="nav-bold">Cart</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- SUB NAVBAR -->
+  <nav class="sub-nav">
+    <span>☰ All</span>
+    <span>Today's Deals</span>
+    <span>Gift Cards</span>
+    <span>Registry</span>
+    <span>Sell</span>
+    <span>Prime Video</span>
+    <span>Customer Service</span>
+    <span class="prime-badge">★ Prime</span>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="hero-banner">
+    <div class="hero-content">
+      <h1>Smart MacBook Essentials</h1>
+      <p>Upgrade performance and style with must-have accessories.</p>
+      <button class="hero-cta" onclick="window.location.href='product.html'">Shop Now</button>
+    </div>
+    <div class="hero-img-placeholder">
+      <img src="https://m.media-amazon.com/images/I/71y42Ysc0ZL._AC_SL1500_.jpg" alt="MacBook Banner" class="hero-img" />
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-grid">
+
+    <!-- ROW 1: Fashion + Techie Mom + Makeup -->
+    <section class="section-row three-col">
+
+      <div class="section-card">
+        <h3>Shop Fashion for less</h3>
+        <div class="fashion-grid">
+          <div class="fashion-img">
+            <img src="https://m.media-amazon.com/images/I/71fYPEgZZPL._AC_UL320_.jpg" alt="Fashion" />
+          </div>
+          <div class="fashion-labels">
+            <span>Dresses under $30</span>
+            <span>Dresses under $50</span>
+            <span>Shoes under $50</span>
+            <span>See all deals</span>
+          </div>
+        </div>
+        <a href="#">See more</a>
+      </div>
+
+      <div class="section-card">
+        <h3>Gifts for techie Mom</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb tablet">
+              <img src="https://m.media-amazon.com/images/I/713r2sAaC+L._AC_UY218_.jpg" alt="Tablet" />
+            </div>
+            <p class="thumb-name">Tablet</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb headphones">
+              <img src="https://m.media-amazon.com/images/I/61NWSTi5lYL._AC_UY218_.jpg" alt="Headphones" />
+            </div>
+            <p class="thumb-name">Headphones</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb smartwatch">
+              <img src="https://m.media-amazon.com/images/I/71GsDAbysoL._AC_SX322_CB1169409_QL70_.jpg" alt="Smartwatch" />
+            </div>
+            <p class="thumb-name">Smartwatch</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb camera">
+              <img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/079b698f-fa7b-4cf6-90ed-d2efc0646a2d_MuseDesktop372X232_1X/AIS_MDay26_QC_Exports_MDay26_19_Muse_Prod_melody_homepage_372x232_1X._SY116_CB784418540_.jpg" alt="Camera" />
+            </div>
+            <p class="thumb-name">Camera</p>
+          </div>
+        </div>
+        <a href="#">Mother's day gifts</a>
+      </div>
+
+      <div class="section-card">
+        <h3>Makeup</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb lamp">
+              <img src="https://m.media-amazon.com/images/I/71lskolSQPL._AC_UL320_.jpg" alt="Brushes" />
+            </div>
+            <p class="thumb-name">Brushes</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb mirror">
+              <img src="https://m.media-amazon.com/images/I/811AEitgKrL._AC_UL320_.jpg" alt="Sponge" />
+            </div>
+            <p class="thumb-name">Sponge</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb rug">
+              <img src="https://m.media-amazon.com/images/I/91XVYj7Q2wL._AC_UL320_.jpg" alt="Eye Makeup" />
+            </div>
+            <p class="thumb-name">Eye Makeup</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb throw">
+              <img src="https://m.media-amazon.com/images/I/615tifniQIL._AC_UL320_.jpg" alt="Lip Color" />
+            </div>
+            <p class="thumb-name">Lip Color</p>
+          </div>
+        </div>
+        <a href="#">Shop makeup</a>
+      </div>
+
+    </section>
+
+    <!-- ROW 2: New Categories -->
+    <section class="section-row four-col new-categories">
+
+      <div class="section-card new-cat">
+        <div class="new-cat-badge">NEW</div>
+        <h3>🍽️ Grocery &amp; Gourmet</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb snacks">
+              <img src="https://m.media-amazon.com/images/I/91dqrCz23TL._AC_UL320_.jpg" alt="Snacks" />
+            </div>
+            <p class="thumb-name">Snacks</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb coffee2">
+              <img src="https://m.media-amazon.com/images/I/81pdpxJAKiL._AC_UL320_.jpg" alt="Coffee" />
+            </div>
+            <p class="thumb-name">Coffee</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb chocolate">
+              <img src="https://m.media-amazon.com/images/I/71601AjxiRL._AC_UL320_.jpg" alt="Chocolate" />
+            </div>
+            <p class="thumb-name">Chocolate</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb organic">
+              <img src="https://m.media-amazon.com/images/I/61qEJDrJXNL._AC_UL320_.jpg" alt="Organic" />
+            </div>
+            <p class="thumb-name">Organic</p>
+          </div>
+        </div>
+        <a href="#">Shop Grocery</a>
+      </div>
+
+      <div class="section-card new-cat">
+        <div class="new-cat-badge">NEW</div>
+        <h3>🌸 Garden &amp; Outdoor</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb plants">
+              <img src="https://m.media-amazon.com/images/I/71a+FMczcwL._AC_UL320_.jpg" alt="Plants" />
+            </div>
+            <p class="thumb-name">Plants</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb tools">
+              <img src="https://m.media-amazon.com/images/I/71nCRV+AxFL._AC_UL320_.jpg" alt="Garden Tools" />
+            </div>
+            <p class="thumb-name">Garden Tools</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb patio">
+              <img src="https://m.media-amazon.com/images/I/91R78IxXj1L._AC_UL320_.jpg" alt="Patio" />
+            </div>
+            <p class="thumb-name">Patio</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb seeds">
+              <img src="https://m.media-amazon.com/images/I/71q52wjKpOL._AC_SY300_SX300_QL70_FMwebp_.jpg" alt="Seeds" />
+            </div>
+            <p class="thumb-name">Seeds</p>
+          </div>
+        </div>
+        <a href="#">Explore Outdoors</a>
+      </div>
+
+    </section>
+
+    <!-- ROW 3: Best Sellers Clothing (horizontal scroll) -->
+    <section class="section-full">
+      <div class="section-card wide">
+        <h3>Best Sellers in Clothing, Shoes &amp; Jewelry</h3>
+        <div class="horizontal-scroll">
+
+          <div class="product-card" onclick="addToCartFromHome('Shoes Woman','$71.55','https://m.media-amazon.com/images/I/81CQag6vagL._AC_UL320_.jpg')">
+            <div class="product-img-wrap shoes-bg">
+              <img src="https://m.media-amazon.com/images/I/81CQag6vagL._AC_UL320_.jpg" alt="Shoes Woman" class="product-img" />
+            </div>
+            <p class="prod-card-name">Shoes Woman</p>
+            <span class="prod-card-price">$71.55</span>
+            <button class="add-cart-mini" onclick="event.stopPropagation();addToCartFromHome('Shoes Woman','$71.55','https://m.media-amazon.com/images/I/81CQag6vagL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card" onclick="addToCartFromHome('Abayas Dress','$12.99','https://m.media-amazon.com/images/I/517tS7avevL._AC_UL320_.jpg')">
+            <div class="product-img-wrap gloves-bg">
+              <img src="https://m.media-amazon.com/images/I/517tS7avevL._AC_UL320_.jpg" alt="Abayas Dress" class="product-img" />
+            </div>
+            <p class="prod-card-name">Abayas Dress</p>
+            <span class="prod-card-price">$12.99</span>
+            <button class="add-cart-mini" onclick="event.stopPropagation();addToCartFromHome('Abayas Dress','$12.99','https://m.media-amazon.com/images/I/517tS7avevL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap tshirt-bg">
+              <img src="https://m.media-amazon.com/images/I/81zWv3pl7cL._AC_UL320_.jpg" alt="Jewelry Organizer Box" class="product-img" />
+            </div>
+            <p class="prod-card-name">Jewelry Organizer Box</p>
+            <span class="prod-card-price">$15.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Jewelry Organizer Box','$15.99','https://m.media-amazon.com/images/I/81zWv3pl7cL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap sneakers-bg">
+              <img src="https://m.media-amazon.com/images/I/61k0ydxg+wL._AC_UL320_.jpg" alt="Crossbody Bags" class="product-img" />
+            </div>
+            <p class="prod-card-name">Crossbody Bags</p>
+            <span class="prod-card-price">$28.70</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Crossbody Bags','$28.70','https://m.media-amazon.com/images/I/61k0ydxg+wL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap jacket-bg">
+              <img src="https://m.media-amazon.com/images/I/71ncoClSEVL._AC_UL320_.jpg" alt="Puffer Jacket" class="product-img" />
+            </div>
+            <p class="prod-card-name">Puffer Jacket</p>
+            <span class="prod-card-price">$68.17</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Puffer Jacket','$68.17','https://m.media-amazon.com/images/I/71ncoClSEVL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap dress-bg">
+              <img src="https://m.media-amazon.com/images/I/71h646RdUHL._AC_UL320_.jpg" alt="Floral Dress" class="product-img" />
+            </div>
+            <p class="prod-card-name">Floral Dress</p>
+            <span class="prod-card-price">$39.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Floral Dress','$39.99','https://m.media-amazon.com/images/I/71h646RdUHL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap watch-bg">
+              <img src="https://m.media-amazon.com/images/I/816p5ZS1NoL._AC_UL320_.jpg" alt="Classic Watch" class="product-img" />
+            </div>
+            <p class="prod-card-name">Classic Watch</p>
+            <span class="prod-card-price">$129.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Classic Watch','$129.99','https://m.media-amazon.com/images/I/816p5ZS1NoL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ROW 4: Kitchen (horizontal scroll) -->
+    <section class="section-full">
+      <div class="section-card wide">
+        <h3>International top sellers in Kitchen</h3>
+        <div class="horizontal-scroll">
+
+          <div class="product-card">
+            <div class="product-img-wrap tumbler-bg">
+              <img src="https://m.media-amazon.com/images/I/51-U5dEbEBL._AC_UL320_.jpg" alt="Stanley Cup" class="product-img" />
+            </div>
+            <p class="prod-card-name">Stanley Cup</p>
+            <span class="prod-card-price">$35.00</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Stanley Cup','$35.00','https://m.media-amazon.com/images/I/51-U5dEbEBL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap mealprep-bg">
+              <img src="https://m.media-amazon.com/images/I/914usSq-YdL._AC_UL320_.jpg" alt="Meal Prep Set" class="product-img" />
+            </div>
+            <p class="prod-card-name">Meal Prep Set</p>
+            <span class="prod-card-price">$29.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Meal Prep Set','$29.99','https://m.media-amazon.com/images/I/914usSq-YdL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap airfryer-bg">
+              <img src="https://m.media-amazon.com/images/I/71QwoGmcfUL._AC_UY218_.jpg" alt="Air Fryer" class="product-img" />
+            </div>
+            <p class="prod-card-name">Air Fryer</p>
+            <span class="prod-card-price">$79.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Air Fryer','$79.99','https://m.media-amazon.com/images/I/71QwoGmcfUL._AC_UY218_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap knifeset-bg">
+              <img src="https://m.media-amazon.com/images/I/71cg-tpm5sL._AC_UL320_.jpg" alt="Knife Set" class="product-img" />
+            </div>
+            <p class="prod-card-name">Knife Set</p>
+            <span class="prod-card-price">$59.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Knife Set','$59.99','https://m.media-amazon.com/images/I/71cg-tpm5sL._AC_UL320_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap silicone-bg">
+              <img src="https://m.media-amazon.com/images/I/61spl7KkWkL._AC_SX322_CB1169409_QL70_.jpg" alt="Silicone Molds" class="product-img" />
+            </div>
+            <p class="prod-card-name">Silicone Molds</p>
+            <span class="prod-card-price">$19.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Silicone Molds','$19.99','https://m.media-amazon.com/images/I/61spl7KkWkL._AC_SX322_CB1169409_QL70_.jpg')">+ Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap pressurecooker-bg">
+              <img src="https://m.media-amazon.com/images/I/61TQJ9tFD3L._AC_UY218_.jpg" alt="Instant Pot" class="product-img" />
+            </div>
+            <p class="prod-card-name">Instant Pot</p>
+            <span class="prod-card-price">$99.99</span>
+            <button class="add-cart-mini" onclick="addToCartFromHome('Instant Pot','$99.99','https://m.media-amazon.com/images/I/61TQJ9tFD3L._AC_UY218_.jpg')">+ Add to Cart</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ROW 5: Electronics + Fitness + Family -->
+    <section class="section-row three-col">
+
+      <div class="section-card">
+        <h3>Elevate your Electronics</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb drone"><img src="https://m.media-amazon.com/images/I/81a7QAIa0PL._AC_UL320_.jpg" alt="Drone" /></div>
+            <p class="thumb-name">Drone</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb ipad"><img src="https://m.media-amazon.com/images/I/71E02TiM94L._AC_UY218_.jpg" alt="iPad" /></div>
+            <p class="thumb-name">iPad</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb drill"><img src="https://m.media-amazon.com/images/I/71VneS53BYL._AC_UY218_.jpg" alt="Laptop" /></div>
+            <p class="thumb-name">Laptop</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb router"><img src="https://m.media-amazon.com/images/I/71cmAChhQKL._AC_UY218_.jpg" alt="AirPods" /></div>
+            <p class="thumb-name">AirPods</p>
+          </div>
+        </div>
+        <a href="#">See all</a>
+      </div>
+
+      <div class="section-card">
+        <h3>Gear up to get fit</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb dumbbell"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Clothing._SY116_CB549022351_.jpg" alt="Clothing" /></div>
+            <p class="thumb-name">Clothing</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb fitness-watch"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Trackers._SY116_CB549022351_.jpg" alt="Trackers" /></div>
+            <p class="thumb-name">Trackers</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb band"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Equipment._SY116_CB549022351_.jpg" alt="Equipment" /></div>
+            <p class="thumb-name">Equipment</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb mat"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Deals_Fitness._SY116_CB549022351_.jpg" alt="Deals" /></div>
+            <p class="thumb-name">Fitness Deals</p>
+          </div>
+        </div>
+        <a href="#">Fitness views</a>
+      </div>
+
+      <div class="section-card">
+        <h3>Have more fun with family</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb boardgame"><img src="https://m.media-amazon.com/images/I/717eYh1+G9L._AC_UL320_.jpg" alt="Board Game" /></div>
+            <p class="thumb-name">Board Game</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb playset"><img src="https://m.media-amazon.com/images/I/71VGyE6QJzL._AC_UL320_.jpg" alt="Playset" /></div>
+            <p class="thumb-name">Playset</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb lego"><img src="https://m.media-amazon.com/images/I/810swV6LJML._AC_UL320_.jpg" alt="Lego" /></div>
+            <p class="thumb-name">Lego</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb bike"><img src="https://m.media-amazon.com/images/I/71QDIFU8lNL._AC_UY218_.jpg" alt="Bike" /></div>
+            <p class="thumb-name">Bike</p>
+          </div>
+        </div>
+        <a href="#">See all</a>
+      </div>
+
+    </section>
+
+    <!-- ROW 6: Watches + Beauty -->
+    <section class="section-row four-col">
+
+      <div class="section-card">
+        <h3>Most-loved watches</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb watch1"><img src="https://m.media-amazon.com/images/I/91uuNawdvzL._AC_UL320_.jpg" alt="Classic Watch" /></div>
+            <p class="thumb-name">Classic Watch</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb watch2"><img src="https://m.media-amazon.com/images/I/7197dE43HcL._AC_UL320_.jpg" alt="Gold Watch" /></div>
+            <p class="thumb-name">Gold Watch</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb watch3"><img src="https://m.media-amazon.com/images/I/71QDsaFZF9L._AC_UL320_.jpg" alt="Sport Watch" /></div>
+            <p class="thumb-name">Sport Watch</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb watch4"><img src="https://m.media-amazon.com/images/I/71kbRVr8YfL._AC_UL320_.jpg" alt="Smart Watch" /></div>
+            <p class="thumb-name">Smart Watch</p>
+          </div>
+        </div>
+        <a href="#">Browse more</a>
+      </div>
+
+      <div class="section-card">
+        <h3>Best Sellers in Beauty</h3>
+        <div class="card-grid two-col">
+          <div class="product-thumb-wrap">
+            <div class="product-thumb skincare"><img src="https://m.media-amazon.com/images/I/51ubxqzNGIL._AC_UL320_.jpg" alt="Skincare" /></div>
+            <p class="thumb-name">Skincare</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb makeup"><img src="https://m.media-amazon.com/images/I/519r7XqaITL._AC_UL320_.jpg" alt="Makeup" /></div>
+            <p class="thumb-name">Makeup</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb perfume"><img src="https://m.media-amazon.com/images/I/61wLBqnPuPL._AC_UL320_.jpg" alt="Perfume" /></div>
+            <p class="thumb-name">Perfume</p>
+          </div>
+          <div class="product-thumb-wrap">
+            <div class="product-thumb hairClips"><img src="https://m.media-amazon.com/images/I/91b7lLP3n+L._AC_UL320_.jpg" alt="Hair Clips" /></div>
+            <p class="thumb-name">Hair Clips</p>
+          </div>
+        </div>
+        <a href="#">Browse more</a>
+      </div>
+
+    </section>
+
+    <!-- Personalized Recommendations -->
+    <section class="section-full recommendations">
+      <h2>See personalized recommendations</h2>
+      <button class="sign-in-btn">Sign in</button>
+      <p>New customer? <a href="#">Start here.</a></p>
+    </section>
+
+  </main>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">✓ Added to cart!</div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#" class="back-to-top">Back to top</a>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Get to Know Us</h4>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">About Amazon</a></li>
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Amazon Devices</a></li>
+          <li><a href="#">Amazon Science</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Make Money with Us</h4>
+        <ul>
+          <li><a href="#">Sell products on Amazon</a></li>
+          <li><a href="#">Sell on Amazon Business</a></li>
+          <li><a href="#">Sell apps on Amazon</a></li>
+          <li><a href="#">Become an Affiliate</a></li>
+          <li><a href="#">Advertise Your Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Amazon Payment Products</h4>
+        <ul>
+          <li><a href="#">Amazon Business Card</a></li>
+          <li><a href="#">Shop with Points</a></li>
+          <li><a href="#">Reload Your Balance</a></li>
+          <li><a href="#">Amazon Currency Converter</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Let Us Help You</h4>
+        <ul>
+          <li><a href="#">Your Account</a></li>
+          <li><a href="#">Your Orders</a></li>
+          <li><a href="#">Shipping Rates &amp; Policies</a></li>
+          <li><a href="#">Returns &amp; Replacements</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-logo">amazon</div>
+      <div class="footer-links">
+        <a href="#">Conditions of Use</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Your Ads Privacy Choices</a>
+      </div>
+      <p class="footer-copy">&copy; 1996-2026, Amazon.com, Inc. or its affiliates</p>
+    </div>
+  </footer>
+
+  <script>
+    // ── Cart helpers ──
+    function getCart() { return JSON.parse(localStorage.getItem('amazonCart') || '[]'); }
+    function saveCart(c) { localStorage.setItem('amazonCart', JSON.stringify(c)); }
+
+    function updateCartCount() {
+      const cart = getCart();
+      const total = cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById('cartCount').textContent = total;
+    }
+
+    function addToCartFromHome(name, price, img) {
+      const cart = getCart();
+      const existing = cart.find(i => i.name === name);
+      if (existing) { existing.qty += 1; }
+      else { cart.push({ name, price, img, qty: 1 }); }
+      saveCart(cart);
+      updateCartCount();
+      showToast();
+    }
+
+    function showToast() {
+      const t = document.getElementById('toast');
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2000);
+    }
+
+    updateCartCount();
+  </script>
+
+</body>
+</html>
